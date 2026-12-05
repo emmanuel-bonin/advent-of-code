@@ -7,12 +7,7 @@ map = 'roygbv'
 def compute_dist(a, b):
     idx = map.index(b)
     last_idx = map.index(a)
-    if idx < last_idx:
-        return 6 - (last_idx - idx)
-    elif idx == last_idx:
-        return 6
-    else:
-        return idx - last_idx
+    return len(map) - (last_idx - idx) if idx <= last_idx else idx - last_idx
 
 waypoints = ""
 start = 'r'
